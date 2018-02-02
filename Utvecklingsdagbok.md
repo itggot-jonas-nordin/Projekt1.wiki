@@ -1,3 +1,15 @@
+# 2018-02-02
+
+## Vad har jag gjort idag?
+Idag har jag länkat fonten från material.io till min sida för att lätt kunna lägga till och justera ikoner. Jag har även gjort klart min header med logga och ikon till profil, jag har också börjat designa menyn med ikoner och länkar.
+
+## Vad har du lärt dig/vad var svårt?
+Jag har idag lärt mig hur man använder sig av och länkar fonten från material.io, framförallt hur man stylar den i CSS.
+
+## Vad ska jag göra nästa gång?
+Nästa gång ska jag skriva Javascript-koden för menyn, jag ska även göra snygga animations till menyn då man trycker fram eller bort den.
+
+
 # 2018-01-26
 
 ## Vad har jag gjort idag?
@@ -8,6 +20,8 @@ Idag har jag lärt mig att man kan använda sig av en font istället för bilder
 
 ## Vad ska jag göra nästa gång?
 Nästa gång ska jag installera en font till min hemsida från hemsidan "https://material.io/icons/"
+
+
 
 # 2018-01-19
 
