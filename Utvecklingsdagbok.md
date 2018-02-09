@@ -1,3 +1,17 @@
+# 2018-02-09
+
+## Vad har jag gjort idag?
+Idag har jag gjort en fungerande meny som använder javascript. 
+
+## Vad har du lärt dig/vad var svårt?
+Jag har lärt mig (dock ytterst lite) om hur javascript fungerar. Det var även detta som var svårast att förstå idag. 
+
+## Vad ska jag göra nästa gång?
+Nästa gång ska jag gå vidare från min header och börja koda resten av sidan med bilder, länkar, texter osv.
+
+
+
+
 # 2018-02-02
 
 ## Vad har jag gjort idag?
