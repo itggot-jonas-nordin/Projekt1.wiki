@@ -1,6 +1,19 @@
 # 2018-02-09
 
 ## Vad har jag gjort idag?
+Idag har lektionen inte varit lika produktiv som andra gånger, däremot har den varit mycket lärorik då jag fått en större inblick i hur transitions och skalning av bakgrunds bilder fungerar. 
+
+## Vad har du lärt dig/vad var svårt?
+Som sagt har jag lärt mig om transitions och skalning av bakgrundsbilder. Det är även detta som varit svårt och tidskrävande. 
+
+## Vad ska jag göra nästa gång?
+Nästa gång ska jag försöka fixa transitions då menyn ska visas och fixa skalningen på bakgrundsbilden i banner klassen.
+
+
+
+# 2018-02-09
+
+## Vad har jag gjort idag?
 Idag har jag gjort en fungerande meny som använder javascript. 
 
 ## Vad har du lärt dig/vad var svårt?
