@@ -1,4 +1,4 @@
-# 2018-02-09
+# 2018-03-02
 
 ## Vad har jag gjort idag?
 Idag har lektionen inte varit lika produktiv som andra gånger, däremot har den varit mycket lärorik då jag fått en större inblick i hur transitions och skalning av bakgrunds bilder fungerar. 
