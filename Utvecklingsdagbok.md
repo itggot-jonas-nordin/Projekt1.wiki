@@ -1,3 +1,16 @@
+# 2018-03-17
+
+## Vad har jag gjort idag?
+Idag har jag fixat stasis på hemsidan och gjort transitions på menyraden. 
+
+## Vad har du lärt dig/vad var svårt?
+Idag har jag lärt mig att använda och framförallt implementera "Stasis" till min hemsida.
+Vad jag tyckte var svårt denna lektionen var att få till snygga transitions på menyraden.
+
+## Vad ska jag göra nästa gång?
+Nästa gång ska jag Photoshoppa mina bilder och lägga in den sista informationen på hemsidan. 
+
+
 # 2018-03-02
 
 ## Vad har jag gjort idag?
