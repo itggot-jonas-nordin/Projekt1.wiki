@@ -1,3 +1,14 @@
+# 2018-04-08
+## Vad har jag gjort idag?
+Idag har jag lagt till PSD filer till mitt arbete, jag har anpassat websidan till desktop och städat lite bland mapparna, så som att ta bort gamla filer och liknande.
+
+## Vad har du lärt dig/vad var svårt?
+Att på ett så smidigt sätt som möjligt göra om sidan så den passar till desktop. 
+
+## Vad ska jag göra nästa gång?
+Då detta var sista arbetet innan inlämning finns det inget kvar att göra. 
+
+
 # 2018-03-17
 
 ## Vad har jag gjort idag?
@@ -8,7 +19,7 @@ Idag har jag lärt mig att använda och framförallt implementera "Stasis" till 
 Vad jag tyckte var svårt denna lektionen var att få till snygga transitions på menyraden.
 
 ## Vad ska jag göra nästa gång?
-Nästa gång ska jag Photoshoppa mina bilder och lägga in den sista informationen på hemsidan. 
+Nästa gång ska jag Photoshoppa mina bilder och lägga in den sista informationen på hemsidan. Sidan ska även anpassas till PC.
 
 
 # 2018-03-02
