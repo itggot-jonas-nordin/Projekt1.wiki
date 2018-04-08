@@ -3,7 +3,7 @@
 Idag har jag lagt till PSD filer till mitt arbete, jag har anpassat websidan till desktop och städat lite bland mapparna, så som att ta bort gamla filer och liknande.
 
 ## Vad har du lärt dig/vad var svårt?
-Att på ett så smidigt sätt som möjligt göra om sidan så den passar till desktop. 
+Att på ett så smidigt sätt som möjligt göra om sidan så den passar till desktop tyckte jag var svårt, därmed har jag lärt mig hur jag till nästa gång ska göra just detta. 
 
 ## Vad ska jag göra nästa gång?
 Då detta var sista arbetet innan inlämning finns det inget kvar att göra. 
